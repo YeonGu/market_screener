@@ -430,6 +430,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1173382,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies",CAE INC,2026-11-23
 1173420,1040,Gold and Silver Ores,NOVAGOLD RESOURCES INC,2026-11-23
 1173489,7370,"Services-Computer Programming, Data Processing, Etc.",CEVA INC,2026-11-23
+1173514,3537,"Industrial Trucks, Tractors, Trailors & Stackers","HYSTER-YALE, INC.",2026-12-01
 1174169,4911,Electric Services,ALGONQUIN POWER & UTILITIES CORP.,2026-11-23
 1174850,6021,National Commercial Banks,NICOLET BANKSHARES INC,2026-11-23
 1174922,7011,Hotels & Motels,WYNN RESORTS LTD,2026-11-23
@@ -1062,6 +1063,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1577526,7372,Services-Prepackaged Software,"C3.ai, Inc.",2026-11-23
 1577552,7389,"Services-Business Services, NEC",Alibaba Group Holding Ltd,2026-11-23
 1577670,6798,Real Estate Investment Trusts,Ladder Capital Corp,2026-11-23
+1578732,6531,Real Estate Agents & Managers (For Others),"Marcus & Millichap, Inc.",2026-12-01
 1579091,7389,"Services-Business Services, NEC",Maplebear Inc.,2026-11-23
 1579241,7381,"Services-Detective, Guard & Armored Car Services",Allegion plc,2026-11-23
 1579298,5311,Retail-Department Stores,"Burlington Stores, Inc.",2026-11-23
@@ -1162,6 +1164,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1616707,5961,Retail-Catalog & Mail-Order Houses,Wayfair Inc.,2026-11-23
 1616862,2851,"Paints, Varnishes, Lacquers, Enamels & Allied Prods",Axalta Coating Systems Ltd.,2026-11-23
 1617406,7011,Hotels & Motels,Park Hotels & Resorts Inc.,2026-11-23
+1617553,7370,"Services-Computer Programming, Data Processing, Etc.","ZIPRECRUITER, INC.",2026-12-01
 1617640,7389,"Services-Business Services, NEC","ZILLOW GROUP, INC.",2026-11-23
 1618673,5141,"Wholesale-Groceries, General Line",Performance Food Group Co,2026-11-23
 1618732,7372,Services-Prepackaged Software,"Nutanix, Inc.",2026-11-23
@@ -1270,6 +1273,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1660134,7372,Services-Prepackaged Software,"Okta, Inc.",2026-11-23
 1660280,7372,Services-Prepackaged Software,"Tenable Holdings, Inc.",2026-11-23
 1662579,2836,"Biological Products, (No Diagnostic Substances)","C4 Therapeutics, Inc.",2026-11-23
+1662774,2836,"Biological Products, (No Diagnostic Substances)",IRulya Therapeutics Inc.,2026-12-01
 1662991,7389,"Services-Business Services, NEC",Sezzle Inc.,2026-11-23
 1664703,3620,Electrical Industrial Apparatus,Bloom Energy Corp,2026-11-23
 1665918,5140,Wholesale-Groceries & Related Products,US Foods Holding Corp.,2026-11-23
@@ -1812,6 +1816,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1866581,5810,Retail-Eating & Drinking Places,Dutch Bros Inc.,2026-11-23
 1866633,7372,Services-Prepackaged Software,"Consensus Cloud Solutions, Inc.",2026-11-23
 1866692,7372,Services-Prepackaged Software,"Amplitude, Inc.",2026-11-23
+1866816,3827,Optical Instruments & Lenses,"SYNTEC OPTICS HOLDINGS, INC.",2026-12-01
 1867072,7373,Services-Computer Integrated Systems Design,"Kyndryl Holdings, Inc.",2026-11-23
 1867090,,,"Fundrise Innovation Fund, LLC",2026-11-23
 1867096,2834,Pharmaceutical Preparations,"Xeris Biopharma Holdings, Inc.",2026-11-23
@@ -1961,6 +1966,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1999480,2834,Pharmaceutical Preparations,"Alto Neuroscience, Inc.",2026-11-23
 2000178,3728,"Aircraft Parts & Auxiliary Equipment, NEC",Loar Holdings Inc.,2026-11-23
 2001184,8051,Services-Skilled Nursing Care Facilities,"PACS Group, Inc.",2026-11-23
+2002453,3533,Oil & Gas Field Machinery & Equipment,STAK Inc.,2026-12-01
 2002473,6331,"Fire, Marine & Casualty Insurance",Bowhead Specialty Holdings Inc.,2026-11-23
 2003292,6199,Finance Services,Klarna Group plc,2026-11-23
 200406,2834,Pharmaceutical Preparations,JOHNSON & JOHNSON,2026-11-23
@@ -1980,6 +1986,7 @@ cik,sic,sic_desc,edgar_name,fetched
 2013649,5810,Retail-Eating & Drinking Places,Chagee Holdings Ltd.,2026-11-23
 2013745,2911,Petroleum Refining,"Calumet, Inc. /DE",2026-11-23
 2014596,8093,"Services-Specialty Outpatient Facilities, NEC","Concentra Group Holdings Parent, Inc.",2026-11-23
+201533,4931,Electric & Other Services Combined,CONSUMERS ENERGY CO,2026-12-01
 2015845,1531,Operative Builders,"Everus Construction Group, Inc.",2026-11-23
 2017206,6500,Real Estate,"Millrose Properties, Inc.",2026-11-23
 2017526,8071,Services-Medical Laboratories,"Freenome, Inc.",2026-11-23
@@ -2237,6 +2244,7 @@ cik,sic,sic_desc,edgar_name,fetched
 40729,6022,State Commercial Banks,Ally Financial Inc.,2026-11-23
 40987,5013,Wholesale-Motor Vehicle Supplies & New Parts,GENUINE PARTS CO,2026-11-23
 4127,3674,Semiconductors & Related Devices,"SKYWORKS SOLUTIONS, INC.",2026-11-23
+41719,2621,Paper Mills,Magnera Corp,2026-12-01
 42582,3011,Tires & Inner Tubes,GOODYEAR TIRE & RUBBER CO /OH/,2026-11-23
 42682,3561,Pumps & Pumping Equipment,GORMAN RUPP CO,2026-11-23
 4281,3350,Rolling Drawing & Extruding of  Nonferrous Metals,Howmet Aerospace Inc.,2026-11-23
