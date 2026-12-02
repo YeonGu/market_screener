@@ -23,7 +23,7 @@ SECTORS = [
 
 # 板块：code -> (中文名, 参考 ETF, 大类)
 BOARDS = {
-    "SEMI": ("半导体", "SMH", "TECH"),
+    "SEMI": ("半导体", "SOXX", "TECH"),
     "SOFT": ("软件", "IGV", "TECH"),
     "HARD": ("硬件与网络设备", "XLK", "TECH"),
     "ELEC": ("电子元件与仪器", "XLK", "TECH"),

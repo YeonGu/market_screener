@@ -7,7 +7,7 @@
 | 口径 | |
 |---|---|
 | 成交额 | 近 20 个交易日 volume × VWAP 的中位数；20 天里至少 15 天有成交 |
-| 板块 | SEC EDGAR 的 SIC 码 → 41 个细分板块（各带参考 ETF，如制药 IHE、半导体 SMH）→ 11 大类；`boards.py` 的 `OVERRIDE` 是手工改过的名字 |
+| 板块 | SEC EDGAR 的 SIC 码 → 41 个细分板块（各带参考 ETF，如制药 IHE、半导体 SOXX）→ 11 大类；`boards.py` 的 `OVERRIDE` 是手工改过的名字 |
 | 价格 | Polygon 分组日线（未复权），按 Polygon 拆股记录调整；不调股息 |
 | 对比 | 「新进 / 移出」相对上一期；历史名单在缓存里滚动保留 60 期，页面上 `history/` 可翻看 |
 

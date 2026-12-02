@@ -70,6 +70,9 @@ td.neg{color:var(--red)}
 td.na{color:var(--faint)}
 td.rk{color:var(--mute)} td.rk b{color:var(--ink)}
 td.bd{color:var(--mute);text-align:left}
+td.rep{overflow:hidden;text-overflow:ellipsis;color:#333}
+td.rep b{font-weight:500;color:var(--ink)}
+tr.lead td{border-bottom-color:var(--ink)}
 .new{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--red);margin-left:5px;
   vertical-align:2px}
 svg.sp{display:block}
@@ -114,6 +117,8 @@ footer p{margin:0;max-width:760px}
     <span class="chip" data-pick="board">仅板块前 10 补入</span>
     <span class="chip" data-pick="new">新进</span>
     <span class="sep"></span>
+    <span class="chip" data-pick="etf">行业 ETF</span>
+    <span class="sep"></span>
     <span class="chip on" data-view="group">按板块</span>
     <span class="chip" data-view="flat">平铺</span>
     <span class="count" id="count"></span>
@@ -140,6 +145,68 @@ const COLS = [
   {k:"adv",h:"成交额 / 日", w:80},
   {k:"ra", h:"排名 全 · 板", w:84},
 ];
+const ECOLS = [
+  {k:"t",  h:"代码", l:1, w:70},
+  {k:"n",  h:"代表", l:1},
+  {k:"sp", h:"近 120 日", l:1, nosort:1, w:100},
+  {k:"c",  h:"收盘", w:70},
+  {k:"r1", h:"1 日", w:56}, {k:"r5", h:"5 日", w:56}, {k:"r20", h:"20 日", w:56}, {k:"r60", h:"60 日", w:56},
+  {k:"hi", h:"距 52 周高", w:72}, {k:"m200", h:"距 200 日线", w:76},
+  {k:"adv",h:"成交额 / 日", w:80},
+  {k:"nin",h:"名单内", w:60},
+];
+const MKT = {k:"MKT", n:"大盘"};
+const secname = k => k==="MKT" ? "大盘" : (D.sectors.find(s=>s.k===k)||{}).n || k;
+function prepEtf(){
+  for (const e of D.etfrows){
+    const bn = e.bds.map(b=>D.boards[b].n);
+    if (e.t==="SPY") e.n = "标普 500", e.nh = "<b>标普 500</b>";
+    else if (e.t==="QQQ") e.n = "纳斯达克 100", e.nh = "<b>纳斯达克 100</b>";
+    else if (e.lead){ e.n = `${secname(e.s)}（大类）` + (bn.length?" · "+bn.join(" · "):"");
+                      e.nh = `<b>${esc(secname(e.s))}（大类）</b>` + (bn.length?" · "+bn.map(esc).join(" · "):""); }
+    else { e.n = bn.join(" · "); e.nh = bn.map(esc).join(" · "); }
+  }
+}
+function erow(e, flat){
+  return `<tr class="${e.lead&&!flat&&e.s!=="MKT"?'lead':''}"><td class="t l">${esc(e.t)}</td>`+
+    `<td class="rep l" title="${esc(e.n)}">${e.nh}</td>`+
+    (flat?`<td class="bd">${esc(secname(e.s))}</td>`:"")+
+    `<td class="l">${spark(e.sp)}</td><td>${price(e.c)}</td>`+
+    numcell(e.r1,pct)+numcell(e.r5,pct)+numcell(e.r20,pct)+numcell(e.r60,pct)+numcell(e.hi,pct)+numcell(e.m200,pct)+
+    `<td>${money(e.adv)}</td><td class="rk">${e.nin==null?"—":e.nin}</td></tr>`;
+}
+function ethead(flat){
+  const cs = flat ? [...ECOLS.slice(0,2), {k:"s", h:"大类", l:1, w:90}, ...ECOLS.slice(2)] : ECOLS;
+  return "<tr>"+cs.map(c=>`<th class="${c.l?'l':''} ${st.sort===c.k?'sorted':''}" ${c.w?`style="width:${c.w}px"`:""} ${c.nosort?"":`data-k="${c.k}"`}>`+
+    `${c.h}${st.sort===c.k?(st.dir<0?" ↓":" ↑"):""}</th>`).join("")+"</tr>";
+}
+function visibleEtf(){
+  const q = st.q.trim().toLowerCase();
+  return D.etfrows.filter(e=>{
+    if (st.sec && e.s!==st.sec) return false;
+    if (q && !(e.t.toLowerCase().startsWith(q) || e.n.toLowerCase().includes(q))) return false;
+    return true;
+  });
+}
+function renderEtf(){
+  const rows = visibleEtf();
+  $("#count").textContent = `${rows.length} / ${D.etfrows.length} 只 ETF`;
+  let h = "";
+  if (st.view==="flat"){
+    h = `<section class="sector grid"><div class="slabel"><h2>${st.sec?esc(secname(st.sec)):"行业 ETF"}</h2>`+
+        `<div class="etf">点表头排序比较</div></div><div><table>${ethead(1)}`+
+        rows.slice().sort(cmp).map(e=>erow(e,1)).join("")+`</table></div></section>`;
+  } else {
+    for (const s of [MKT, ...D.sectors]){
+      const rr = rows.filter(e=>e.s===s.k);
+      if (!rr.length) continue;
+      const lead = rr.filter(e=>e.lead).sort(cmp), rest = rr.filter(e=>!e.lead).sort(cmp);
+      h += `<section class="sector grid"><div class="slabel"><h2>${esc(s.n)}</h2></div>`+
+           `<div><table>${ethead(0)}${[...lead,...rest].map(e=>erow(e,0)).join("")}</table></div></section>`;
+    }
+  }
+  return h;
+}
 const st = {q:"", pick:"all", view:"group", sec:null, sort:"adv", dir:-1};
 const $ = s => document.querySelector(s);
 const pct = x => x==null ? "—" : (x>0?"+":"") + (x*100).toFixed(1);
@@ -180,6 +247,7 @@ function thead(flat){
 function cmp(a,b){
   let x=a[st.sort], y=b[st.sort];
   if (st.sort==="b"){ x=D.boards[a.b].n; y=D.boards[b.b].n; }
+  if (st.sort==="s"){ x=secname(a.s); y=secname(b.s); }
   if (x==null && y==null) return 0; if (x==null) return 1; if (y==null) return -1;
   return (typeof x==="string" ? x.localeCompare(y) : x-y) * st.dir;
 }
@@ -195,6 +263,8 @@ function visible(){
   });
 }
 function render(){
+  if (st.pick==="etf"){ $("#main").innerHTML = renderEtf(); $("#gone").style.display="none"; bindSort(); return; }
+  $("#gone").style.display="";
   const rows = visible();
   $("#count").textContent = `${rows.length} / ${D.rows.length} 只`;
   let h = "";
@@ -217,12 +287,17 @@ function render(){
     }
   }
   $("#main").innerHTML = h || `<p style="color:var(--mute)">没有符合条件的名字。</p>`;
+  bindSort();
+}
+function bindSort(){
+  if (!$("#main").innerHTML) $("#main").innerHTML = `<p style="color:var(--mute)">没有符合条件的名字。</p>`;
   document.querySelectorAll("th[data-k]").forEach(th=>th.onclick=()=>{
-    const k=th.dataset.k; if (st.sort===k) st.dir*=-1; else {st.sort=k; st.dir=(k==="t"||k==="n"||k==="b"||k==="ra")?1:-1;}
+    const k=th.dataset.k; if (st.sort===k) st.dir*=-1; else {st.sort=k; st.dir=(k==="t"||k==="n"||k==="b"||k==="s"||k==="ra")?1:-1;}
     render();
   });
 }
 function init(){
+  prepEtf();
   $("#asof").textContent = D.asof;
   const nTop = D.rows.filter(r=>r.ra<=D.rule.all).length;
   const meta = [
@@ -237,7 +312,10 @@ function init(){
   $("#sectors").innerHTML = `<span class="chip on" data-sec="">全部行业</span>` +
     D.sectors.filter(s=>D.rows.some(r=>D.boards[r.b].s===s.k)).map(s=>`<span class="chip" data-sec="${s.k}">${s.n}</span>`).join("");
   document.querySelectorAll("[data-pick]").forEach(c=>c.onclick=()=>{
-    st.pick=c.dataset.pick; document.querySelectorAll("[data-pick]").forEach(x=>x.classList.toggle("on",x===c)); render();});
+    st.pick=c.dataset.pick;
+    if (st.pick==="etf" && (st.sort==="ra"||st.sort==="b")) st.sort="adv", st.dir=-1;
+    if (st.pick!=="etf" && (st.sort==="nin"||st.sort==="s")) st.sort="adv", st.dir=-1;
+    document.querySelectorAll("[data-pick]").forEach(x=>x.classList.toggle("on",x===c)); render();});
   document.querySelectorAll("[data-view]").forEach(c=>c.onclick=()=>{
     st.view=c.dataset.view; document.querySelectorAll("[data-view]").forEach(x=>x.classList.toggle("on",x===c)); render();});
   document.querySelectorAll("[data-sec]").forEach(c=>c.onclick=()=>{
@@ -249,7 +327,7 @@ function init(){
   }
   $("#foot").innerHTML = `<p>宇宙：Polygon 普通股与 ADR（不含 ETF、优先股、权证、SPAC），当天有成交的 ${D.n_universe} 只里排名。`+
     `成交额 = 成交量 × VWAP，取近 ${D.rule.adv_days} 日中位数。板块 = SEC EDGAR 的 SIC 码映射到细分板块（个别大名字手工改），`+
-    `板块旁是参考 ETF。价格已按拆股调整、未调股息。「排名 全 · 板」里加粗的是入选原因。红色 = 负值；红点 = 上一期不在名单里。`+
+    `板块旁是参考 ETF（被动指数型）；「行业 ETF」把它们和 SPY、QQQ 放在一张表里比较，「名单内」= 名单中归该 ETF 所代表板块的个股数。价格已按拆股调整、未调股息。「排名 全 · 板」里加粗的是入选原因。红色 = 负值；红点 = 上一期不在名单里。`+
     `生成于 ${D.built}。　<a href="latest.csv">下载 CSV</a>　<a href="history/">历史名单（最近 60 期）</a></p>`;
   render();
 }

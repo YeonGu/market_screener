@@ -174,6 +174,24 @@ def main():
                 "hi": f(r.off_high), "m200": f(r.vs_ma200), "m50": f(r.vs_ma50), "new": bool(r.new),
                 "sic": r.sic_desc.title(), "sp": spark[t]}
 
+    # 行业 ETF 视图：每只 ETF 一行，标出它代表的大类 / 细分板块；SPY、QQQ 作基准
+    erows = []
+    for t in ["SPY", "QQQ"] + sorted(etf.index.difference(["SPY", "QQQ"])):
+        r = M.loc[t] if t in M.index else None
+        sec_of = [k for k, n, e in SECTORS if e == t]
+        bds = [k for k, v in BOARDS.items() if v[1] == t]
+        s = sec_of[0] if sec_of else (BOARDS[bds[0]][2] if bds else "MKT")
+        f = lambda x: None if x is None or pd.isna(x) else round(float(x), 5)
+        # 名单里归它代表的个股数：大类 ETF 数整个大类，细分 ETF 数它代表的板块
+        n_in = (int((w.board.map(lambda b: BOARDS[b][2]) == s).sum()) if sec_of
+                else int(w.board.isin(bds).sum()) if bds else None)
+        erows.append({"t": t, "s": s, "lead": bool(sec_of) or t in ("SPY", "QQQ"), "bds": bds,
+                      "adv": f(adv.get(t)), "c": f(r["close"]) if r is not None else None,
+                      **{k: (f(r[c]) if r is not None else None) for k, c in
+                         [("r1", "r1"), ("r5", "r5"), ("r20", "r20"), ("r60", "r60"), ("hi", "off_high"), ("m200", "vs_ma200")]},
+                      "nin": n_in,
+                      "sp": [None if np.isnan(x) else round(float(x), 4) for x in C[t].iloc[-SPARK:].to_numpy()] if t in C else []})
+
     data = {
         "asof": str(asof.date()), "prev_asof": prev_asof, "built": str(date.today()),
         "rule": {"all": TOP_ALL, "board": TOP_BOARD, "adv_days": N_ADV},
@@ -181,6 +199,7 @@ def main():
         "boards": {k: {"n": v[0], "etf": v[1], "s": v[2]} for k, v in BOARDS.items()},
         "etf": {t: {k: (None if pd.isna(x) else round(float(x), 5)) for k, x in r.items()} for t, r in etf.iterrows()},
         "rows": [rec(t, r) for t, r in w.iterrows()],
+        "etfrows": erows,
         "gone": [] if gone is None else gone.to_dict("records"),
         "n_universe": int(len(ref.join(adv.rename('adv'), how='inner'))),
     }
