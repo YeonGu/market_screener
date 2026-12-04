@@ -210,6 +210,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1061983,2834,Pharmaceutical Preparations,CYTOKINETICS INC,2026-11-23
 1062231,3714,Motor Vehicle Parts & Accessories,Dauch Corp,2026-11-23
 1062579,7371,Services-Computer Programming Services,AMDOCS LTD,2026-11-23
+1062822,2834,Pharmaceutical Preparations,"LEXICON PHARMACEUTICALS, INC.",2026-12-04
 1063259,1090,Miscellaneous Metal Ores,DENISON MINES CORP.,2026-11-23
 1063761,6798,Real Estate Investment Trusts,SIMON PROPERTY GROUP INC.,2026-11-23
 1064728,1221,Bituminous Coal & Lignite Surface Mining,PEABODY ENERGY CORP,2026-11-23
@@ -666,6 +667,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1378239,4581,"Airports, Flying Fields & Airport Terminal Services",Central North Airport Group,2026-11-23
 1378789,7359,"Services-Equipment Rental & Leasing, NEC",AerCap Holdings N.V.,2026-11-23
 1379041,6331,"Fire, Marine & Casualty Insurance","Employers Holdings, Inc.",2026-11-23
+1379785,,,"Barings BDC, Inc.",2026-12-04
 1381197,6211,"Security Brokers, Dealers & Flotation Companies","Interactive Brokers Group, Inc.",2026-11-23
 1381640,7011,Hotels & Motels,Melco Resorts & Entertainment LTD,2026-11-23
 1381668,6035,"Savings Institution, Federally Chartered",TFS Financial CORP,2026-11-23
@@ -1506,6 +1508,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1759138,2836,"Biological Products, (No Diagnostic Substances)","Cabaletta Bio, Inc.",2026-11-23
 1759425,2834,Pharmaceutical Preparations,"Mirum Pharmaceuticals, Inc.",2026-11-23
 1759509,7389,"Services-Business Services, NEC","Lyft, Inc.",2026-11-23
+1759631,3713,Truck & Bus Bodies,Hyliion Holdings Corp.,2026-12-04
 1759655,8000,Services-Health Services,"Privia Health Group, Inc.",2026-11-23
 1759774,6798,Real Estate Investment Trusts,"Postal Realty Trust, Inc.",2026-11-23
 1760965,2320,"Men's & Boys' Furnishgs, Work Clothg, & Allied Garments","Kontoor Brands, Inc.",2026-11-23
@@ -1803,6 +1806,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1858681,6282,Investment Advice,"Apollo Global Management, Inc.",2026-11-23
 1858985,3021,Rubber & Plastics Footwear,On Holding AG,2026-11-23
 1859392,6211,"Security Brokers, Dealers & Flotation Companies",Galaxy Digital Inc.,2026-11-23
+1859690,7372,Services-Prepackaged Software,Arqit Quantum Inc.,2026-12-04
 1859836,5411,Retail-Grocery Stores,"Yesway, Inc.",2026-11-23
 1860160,3760,Guided Missiles & Space Vehicles & Parts,Firefly Aerospace Inc.,2026-11-23
 1860543,3842,"Orthopedic, Prosthetic & Surgical Appliances & Supplies","Cadre Holdings, Inc.",2026-11-23
@@ -1846,6 +1850,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1878057,7990,Services-Miscellaneous Amusement & Recreation,Super Group (SGHC) Ltd,2026-11-23
 1878848,6199,Finance Services,IREN Ltd,2026-11-23
 1879016,1000,Metal Mining,Ivanhoe Electric Inc.,2026-11-23
+1879726,4812,Radiotelephone Communications,Sidus Space Inc.,2026-12-04
 1880319,2800,Chemicals & Allied Products,Perimeter Group Inc.,2026-11-23
 1880661,6282,Investment Advice,TPG Inc.,2026-11-23
 1881487,1389,"Oil & Gas Field Services, NEC",ProFrac Holding Corp.,2026-11-23
