@@ -1001,6 +1001,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1546066,1382,Oil & Gas Field Exploration Services,PEMBINA PIPELINE CORP,2026-11-23
 1546417,5812,Retail-Eating  Places,"Bloomin' Brands, Inc.",2026-11-23
 1547903,6351,Surety Insurance,"NMI Holdings, Inc.",2026-11-23
+1548536,1040,Gold and Silver Ores,Santacruz Silver Mining Ltd.,2026-12-05
 1549107,7900,Services-Amusement & Recreation Services,Manchester United plc,2026-11-23
 1549595,2834,Pharmaceutical Preparations,"Nurix Therapeutics, Inc.",2026-11-23
 1549802,5990,"Retail-Retail Stores, NEC","JD.com, Inc.",2026-11-23
@@ -1738,6 +1739,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1836981,7372,Services-Prepackaged Software,"BigBear.ai Holdings, Inc.",2026-11-23
 1837240,3569,"General Industrial Machinery & Equipment, NEC",Symbotic Inc.,2026-11-23
 1837493,3841,Surgical & Medical Instruments & Apparatus,QTREX Quantum Ltd.,2026-11-23
+1838163,7373,Services-Computer Integrated Systems Design,Brand Engagement Network Inc.,2026-12-05
 1838359,7371,Services-Computer Programming Services,"Rigetti Computing, Inc.",2026-11-23
 1838406,1311,Crude Petroleum & Natural Gas,BKV Corp,2026-11-23
 1838413,7372,Services-Prepackaged Software,Full Truck Alliance Co. Ltd.,2026-11-23
@@ -1775,6 +1777,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1849253,6411,"Insurance Agents, Brokers & Service","RYAN SPECIALTY HOLDINGS, INC.",2026-11-23
 1849396,7370,"Services-Computer Programming, Data Processing, Etc.",Nexxen International Ltd.,2026-11-23
 1849635,7370,"Services-Computer Programming, Data Processing, Etc.",Trump Media & Technology Group Corp.,2026-11-23
+18498,5661,Retail-Shoe Stores,GENESCO INC,2026-12-05
 1849853,3841,Surgical & Medical Instruments & Apparatus,Stevanato Group S.p.A.,2026-11-23
 1850351,7374,Services-Computer Processing & Data Preparation,"Liftoff Mobile, Inc.",2026-11-23
 1851003,7372,Services-Prepackaged Software,Zeta Global Holdings Corp.,2026-11-23
@@ -1870,6 +1873,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1894562,2836,"Biological Products, (No Diagnostic Substances)","Prime Medicine, Inc.",2026-11-23
 1895262,1381,Drilling Oil & Gas Wells,Noble Corp plc,2026-11-23
 1897762,5045,Wholesale-Computers & Peripheral Equipment & Software,Ingram Micro Holding Corp,2026-11-23
+1898416,2836,"Biological Products, (No Diagnostic Substances)",Alvotech,2026-12-05
 1898718,4700,Transportation Services,GMR Solutions Inc.,2026-11-23
 1899123,6199,Finance Services,Bitdeer Technologies Group,2026-11-23
 1899287,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies","Amprius Technologies, Inc.",2026-11-23
@@ -1884,6 +1888,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1907085,2844,"Perfumes, Cosmetics & Other Toilet Preparations",Oddity Tech Ltd,2026-11-23
 1907108,2836,"Biological Products, (No Diagnostic Substances)","Lexeo Therapeutics, Inc.",2026-12-03
 1907223,2836,"Biological Products, (No Diagnostic Substances)",Greenland Mines Ltd,2026-11-23
+1907709,3841,Surgical & Medical Instruments & Apparatus,vVARDIS Holding AG,2026-12-05
 1907982,7374,Services-Computer Processing & Data Preparation,D-Wave Quantum Inc.,2026-11-23
 1910139,7372,Services-Prepackaged Software,Mobileye Global Inc.,2026-11-23
 1915657,4610,Pipe Lines (No Natural Gas),HF Sinclair Corp,2026-11-23
@@ -1904,6 +1909,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1936258,2834,Pharmaceutical Preparations,NewAmsterdam Pharma Co N.V.,2026-11-23
 1937653,2834,Pharmaceutical Preparations,Zymeworks Inc.,2026-11-23
 1937926,6282,Investment Advice,Brookfield Asset Management Ltd.,2026-11-23
+1940674,3590,Misc Industrial & Commercial Machinery & Equipment,SMX (Security Matters) Public Ltd Co,2026-12-05
 1941365,2511,"Wood Household Furniture, (No Upholstered)","MasterBrand, Inc.",2026-11-23
 1943896,7372,Services-Prepackaged Software,"Rubrik, Inc.",2026-11-23
 1944013,3490,Miscellaneous Fabricated Metal Products,Crane Co,2026-11-23
