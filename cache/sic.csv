@@ -620,6 +620,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1345016,7200,Services-Personal Services,YELP INC,2026-11-23
 1345105,4512,"Air Transportation, Scheduled","Copa Holdings, S.A.",2026-11-23
 1345126,2510,Household Furniture,Compass Diversified Holdings,2026-11-23
+1347178,2834,Pharmaceutical Preparations,Vanda Pharmaceuticals Inc.,2026-12-08
 1347426,6029,"Commercial Banks, NEC",Macro Bank Inc.,2026-11-23
 1347557,4581,"Airports, Flying Fields & Airport Terminal Services",Pacific Airport Group,2026-11-23
 1349436,1311,Crude Petroleum & Natural Gas,SANDRIDGE ENERGY INC,2026-11-24
@@ -1584,6 +1585,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1793229,7389,"Services-Business Services, NEC",Claritev Corp,2026-11-23
 1793659,7990,Services-Miscellaneous Amusement & Recreation,"Rush Street Interactive, Inc.",2026-11-23
 1794515,7372,Services-Prepackaged Software,ZoomInfo Technologies Inc.,2026-11-23
+1794546,3841,Surgical & Medical Instruments & Apparatus,"CARLSMED, INC.",2026-12-08
 1794669,7389,"Services-Business Services, NEC","Shift4 Payments, Inc.",2026-11-23
 1795250,7900,Services-Amusement & Recreation Services,Sphere Entertainment Co.,2026-11-23
 1795586,6199,Finance Services,"Chime Financial, Inc.",2026-11-23
@@ -1770,6 +1772,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1846832,7389,"Services-Business Services, NEC",dLocal Ltd,2026-11-23
 1847367,2834,Pharmaceutical Preparations,ALUMIS INC.,2026-11-23
 1847590,8742,Services-Management Consulting Services,Bowman Consulting Group Ltd.,2026-11-23
+1848275,6200,"Security & Commodity Brokers, Dealers, Exchanges & Services",TOP Financial Group Ltd,2026-12-08
 1848309,1000,Metal Mining,Sigma Lithium Corp,2026-11-23
 1848731,2833,Medicinal Chemicals & Botanical Products,Glass House Brands Inc.,2026-11-23
 1848763,4911,Electric Services,ReNew Energy Global plc,2026-11-23
@@ -2133,8 +2136,11 @@ cik,sic,sic_desc,edgar_name,fetched
 2143673,1090,Miscellaneous Metal Ores,Uranium Royalty Corp.,2026-11-23
 2143850,2834,Pharmaceutical Preparations,"CITY THERAPEUTICS, INC.",2026-12-02
 2152623,6211,"Security Brokers, Dealers & Flotation Companies","Navient Holdings, Inc.",2026-11-23
+2152859,4412,Deep Sea Foreign Transportation of  Freight,Navigator Gas plc,2026-12-08
 21535,3825,Instruments For Meas & Testing of  Electricity & Elec Signals,COHU INC,2026-11-23
 215466,1040,Gold and Silver Ores,"Coeur Mining, Inc.",2026-11-23
+2155396,4923,Natural Gas Transmisison & Distribution,Brookfield Infrastructure Partners Inc.,2026-12-08
+2161815,6512,Opeators of  Nonresidential Buildings,Brookfield Corp Ltd.,2026-12-08
 216228,3561,Pumps & Pumping Equipment,ITT INC.,2026-11-23
 21665,2844,"Perfumes, Cosmetics & Other Toilet Preparations",COLGATE PALMOLIVE CO,2026-11-23
 217346,3720,Aircraft & Parts,TEXTRON INC,2026-11-23
@@ -2374,6 +2380,7 @@ cik,sic,sic_desc,edgar_name,fetched
 709283,3572,Computer Storage Devices,QUANTUM CORP /DE/,2026-11-23
 711377,2835,In Vitro & In Vivo Diagnostic Substances,NEOGEN CORP,2026-11-23
 711404,3851,Ophthalmic Goods,"COOPER COMPANIES, INC.",2026-11-23
+711669,6022,State Commercial Banks,COLONY BANKCORP INC,2026-12-08
 712034,2780,"Blankbooks, Looseleaf Binders & Bookbindg & Relatd Work",ACCO BRANDS Corp,2026-11-23
 712534,6021,National Commercial Banks,FIRST MERCHANTS CORP,2026-11-23
 712537,6021,National Commercial Banks,FIRST COMMONWEALTH FINANCIAL CORP /PA/,2026-11-23
