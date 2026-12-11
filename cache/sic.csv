@@ -360,6 +360,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1126328,6321,Accident & Health Insurance,PRINCIPAL FINANCIAL GROUP INC,2026-11-23
 1126956,4924,Natural Gas Distribution,SPIRE INC,2026-11-23
 1127248,4911,Electric Services,EMERA INC,2026-11-23
+1127371,6022,State Commercial Banks,Community West Bancshares,2026-12-11
 1128361,6021,National Commercial Banks,HOPE BANCORP INC,2026-11-23
 1128928,2000,Food and Kindred Products,FLOWERS FOODS INC,2026-11-23
 1129137,4813,Telephone Communications (No Radiotelephone),AMERICA MOVIL SAB DE CV/,2026-11-23
@@ -954,6 +955,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1520697,8093,"Services-Specialty Outpatient Facilities, NEC","Acadia Healthcare Company, Inc.",2026-11-23
 1521036,2835,In Vitro & In Vivo Diagnostic Substances,"Lantheus Holdings, Inc.",2026-11-23
 1521332,3714,Motor Vehicle Parts & Accessories,Aptiv PLC,2026-11-23
+1521951,6022,State Commercial Banks,"FIRST BUSINESS FINANCIAL SERVICES, INC.",2026-12-11
 1522540,7372,Services-Prepackaged Software,"Marqeta, Inc.",2026-11-23
 1522727,4922,Natural Gas Transmission,"USA Compression Partners, LP",2026-11-23
 1524358,6531,Real Estate Agents & Managers (For Others),MARRIOTT VACATIONS WORLDWIDE Corp,2026-11-23
@@ -1339,6 +1341,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1683541,2833,Medicinal Chemicals & Botanical Products,AURORA CANNABIS INC,2026-11-23
 1683606,7374,Services-Computer Processing & Data Preparation,Cars.com Inc.,2026-11-23
 1683695,7389,"Services-Business Services, NEC","International Money Express, Inc.",2026-11-23
+1684693,2834,Pharmaceutical Preparations,Sol-Gel Technologies Ltd.,2026-12-11
 1685040,6311,Life Insurance,"Brighthouse Financial, Inc.",2026-11-23
 16868,4011,"Railroads, Line-Haul Operating",CANADIAN NATIONAL RAILWAY CO,2026-11-23
 1687187,1220,Silver Ores,"Ramaco Resources, Inc.",2026-11-23
@@ -1629,6 +1632,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1808834,7359,"Services-Equipment Rental & Leasing, NEC","PROG Holdings, Inc.",2026-11-23
 1809104,7389,"Services-Business Services, NEC","Alight, Inc. / Delaware",2026-11-23
 1809196,2836,"Biological Products, (No Diagnostic Substances)",Immatics N.V.,2026-11-23
+1809519,7374,Services-Computer Processing & Data Preparation,"GoodRx Holdings, Inc.",2026-12-11
 1809587,6531,Real Estate Agents & Managers (For Others),KE Holdings Inc.,2026-11-23
 1809987,3829,"Measuring & Controlling Devices, NEC","Mirion Technologies, Inc.",2026-11-23
 1810019,7370,"Services-Computer Programming, Data Processing, Etc.","Rackspace Technology, Inc.",2026-11-23
@@ -1759,6 +1763,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1841644,6141,Personal Credit Institutions,PicS N.V.,2026-11-23
 1841666,1311,Crude Petroleum & Natural Gas,APA Corp,2026-11-23
 1841925,3674,Semiconductors & Related Devices,"indie Semiconductor, Inc.",2026-11-23
+1841968,6282,Investment Advice,"Ridgepost Capital, Inc.",2026-12-11
 1842022,4922,Natural Gas Transmission,"DT Midstream, Inc.",2026-11-23
 1842295,2836,"Biological Products, (No Diagnostic Substances)","Maze Therapeutics, Inc.",2026-11-23
 1842827,7370,"Services-Computer Programming, Data Processing, Etc.",Kanzhun Ltd,2026-11-23
@@ -1769,6 +1774,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1845338,7372,Services-Prepackaged Software,monday.com Ltd.,2026-11-23
 1845815,7389,"Services-Business Services, NEC",Payoneer Global Inc.,2026-11-23
 1845840,4899,"Communications Services, NEC",Telesat Corp,2026-11-23
+1846069,7370,"Services-Computer Programming, Data Processing, Etc.","Nextdoor Holdings, Inc.",2026-12-11
 1846253,8731,Services-Commercial Physical & Biological Research,"OmniAb, Inc.",2026-11-23
 1846576,2300,Apparel & Other Finishd Prods of  Fabrics & Similar Matl,"FIGS, Inc.",2026-11-23
 1846832,7389,"Services-Business Services, NEC",dLocal Ltd,2026-11-23
@@ -2129,6 +2135,7 @@ cik,sic,sic_desc,edgar_name,fetched
 2126198,1389,"Oil & Gas Field Services, NEC",Expro Ltd,2026-11-23
 2127043,5812,Retail-Eating  Places,Jersey Mike's Subs Inc.,2026-11-23
 2128626,0100,Agricultural Production-Crops,Vylor Inc.,2026-11-23
+2130357,7372,Services-Prepackaged Software,"Anthropic, PBC",2026-12-11
 2130606,2834,Pharmaceutical Preparations,"Obsidian Therapeutics, Inc.",2026-11-23
 2131524,2834,Pharmaceutical Preparations,"Braveheart Bio, Inc.",2026-11-23
 2132582,3812,"Search, Detection, Navigation, Guidance, Aeronautical Sys",Lyntris Inc.,2026-11-23
