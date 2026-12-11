@@ -472,6 +472,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1236275,5030,Wholesale-Lumber & Other Construction Materials,"QXO, Inc.",2026-11-23
 1237831,3841,Surgical & Medical Instruments & Apparatus,GLOBUS MEDICAL INC,2026-11-23
 1243429,3312,"Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)",ArcelorMittal,2026-11-23
+1253689,2834,Pharmaceutical Preparations,"CRESCENT BIOPHARMA, INC.",2026-12-11
 1253986,6798,Real Estate Investment Trusts,ARBOR REALTY TRUST INC,2026-11-23
 1258602,6141,Personal Credit Institutions,NELNET INC,2026-11-23
 1260221,3728,"Aircraft Parts & Auxiliary Equipment, NEC",TransDigm Group INC,2026-11-23
@@ -998,6 +999,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1540171,2834,Pharmaceutical Preparations,Avalyn Pharma Inc.,2026-11-23
 1541401,6798,Real Estate Investment Trusts,"Empire State Realty Trust, Inc.",2026-11-23
 1543151,7389,"Services-Business Services, NEC","Uber Technologies, Inc",2026-11-23
+1544206,,,"Carlyle Secured Lending, Inc.",2026-12-11
 1544522,7372,Services-Prepackaged Software,Freshworks Inc.,2026-11-23
 1546066,1382,Oil & Gas Field Exploration Services,PEMBINA PIPELINE CORP,2026-11-23
 1546417,5812,Retail-Eating  Places,"Bloomin' Brands, Inc.",2026-11-23
@@ -2462,6 +2464,7 @@ cik,sic,sic_desc,edgar_name,fetched
 748268,7372,Services-Prepackaged Software,"Red Cat Holdings, Inc.",2026-11-23
 749098,3714,Motor Vehicle Parts & Accessories,MAGNA INTERNATIONAL INC,2026-11-23
 749251,8741,Services-Management Services,GARTNER INC,2026-11-23
+750558,6022,State Commercial Banks,QNB CORP.,2026-12-11
 750577,6022,State Commercial Banks,HANCOCK WHITNEY CORP,2026-11-23
 750686,6021,National Commercial Banks,CAMDEN NATIONAL CORP,2026-11-23
 751364,6798,Real Estate Investment Trusts,"NNN REIT, INC.",2026-11-23
