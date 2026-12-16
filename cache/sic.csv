@@ -328,6 +328,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1110646,7372,Services-Prepackaged Software,"NetEase, Inc.",2026-11-23
 1110803,3826,Laboratory Analytical Instruments,"ILLUMINA, INC.",2026-11-23
 1111335,3714,Motor Vehicle Parts & Accessories,VISTEON CORP,2026-11-23
+1111485,3851,Ophthalmic Goods,"RxSight, Inc.",2026-12-16
 1111711,4931,Electric & Other Services Combined,NISOURCE INC.,2026-11-23
 1111928,3674,Semiconductors & Related Devices,IPG PHOTONICS CORP,2026-11-23
 1113169,6282,Investment Advice,PRICE T ROWE GROUP INC,2026-11-23
@@ -740,6 +741,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1414932,,,Oaktree Specialty Lending Corp,2026-11-23
 1415404,4899,"Communications Services, NEC",EchoStar CORP,2026-11-23
 1415921,4412,Deep Sea Foreign Transportation of  Freight,Navios Maritime Partners L.P.,2026-11-23
+1418076,,,SLR Investment Corp.,2026-12-16
 1418121,6798,Real Estate Investment Trusts,"Apple Hospitality REIT, Inc.",2026-11-23
 1418135,2080,Beverages,Keurig Dr Pepper Inc.,2026-11-23
 1418819,4899,"Communications Services, NEC",Iridium Communications Inc.,2026-11-23
@@ -1598,6 +1600,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1795250,7900,Services-Amusement & Recreation Services,Sphere Entertainment Co.,2026-11-23
 1795586,6199,Finance Services,"Chime Financial, Inc.",2026-11-23
 1795589,7372,Services-Prepackaged Software,Kingsoft Cloud Holdings Ltd,2026-11-23
+1795815,6021,National Commercial Banks,California BanCorp \ CA,2026-12-16
 1796022,6282,Investment Advice,StepStone Group Inc.,2026-11-23
 1796073,1040,Gold and Silver Ores,Vizsla Silver Corp.,2026-11-23
 1796209,7340,Services-To Dwellings & Other Buildings,APi Group Corp,2026-11-23
@@ -1715,6 +1718,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1828105,6331,"Fire, Marine & Casualty Insurance",Hippo Holdings Inc.,2026-11-23
 1828108,7373,Services-Computer Integrated Systems Design,"Aurora Innovation, Inc.",2026-11-23
 1828318,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies",Enovix Corp,2026-11-23
+1828365,2111,Cigarettes,RLX Technology Inc.,2026-12-16
 1828536,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies","Energy Vault Holdings, Inc.",2026-11-23
 1828805,3674,Semiconductors & Related Devices,"Aeluma, Inc.",2026-11-23
 1828962,3559,"Special Industry Machinery, NEC","Cricut, Inc.",2026-11-23
@@ -2060,6 +2064,7 @@ cik,sic,sic_desc,edgar_name,fetched
 2052959,7812,Services-Motion Picture & Video Tape Production,Lionsgate Studios Corp.,2026-11-23
 2054696,7370,"Services-Computer Programming, Data Processing, Etc.",NIQ Global Intelligence plc,2026-11-23
 2055592,6199,Finance Services,"Gemini Space Station, Inc.",2026-11-23
+2056611,2834,Pharmaceutical Preparations,"Latigo Biotherapeutics, Inc.",2026-12-16
 2058584,7372,Services-Prepackaged Software,DarkIris Inc.,2026-11-23
 2058873,3674,Semiconductors & Related Devices,"Qnity Electronics, Inc.",2026-11-23
 2058897,6029,"Commercial Banks, NEC",Grupo Cibest S.A.,2026-11-23
