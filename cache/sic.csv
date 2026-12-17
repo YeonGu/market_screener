@@ -988,6 +988,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1530979,5961,Retail-Catalog & Mail-Order Houses,"Honest Company, Inc.",2026-11-23
 1531031,6029,"Commercial Banks, NEC","Esquire Financial Holdings, Inc.",2026-11-23
 1531152,5331,Retail-Variety Stores,"BJ's Wholesale Club Holdings, Inc.",2026-11-23
+1531177,3841,Surgical & Medical Instruments & Apparatus,"Sight Sciences, Inc.",2026-12-17
 1533232,4911,Electric Services,Brookfield Renewable Partners L.P.,2026-11-23
 1533615,6798,Real Estate Investment Trusts,Chiron Real Estate Inc.,2026-11-23
 1534120,2834,Pharmaceutical Preparations,"Avalo Therapeutics, Inc.",2026-11-23
@@ -2037,6 +2038,7 @@ cik,sic,sic_desc,edgar_name,fetched
 2021728,3674,Semiconductors & Related Devices,Cerebras Systems Inc.,2026-11-23
 2023554,3572,Computer Storage Devices,Sandisk Corp,2026-11-23
 2023658,2834,Pharmaceutical Preparations,Bicara Therapeutics Inc.,2026-11-23
+2024218,4922,Natural Gas Transmission,Summit Midstream Corp,2026-12-17
 2024876,7310,Services-Advertising,Everbright Digital Holding Ltd.,2026-11-25
 2025410,3724,Aircraft Engines & Engine Parts,"StandardAero, Inc.",2026-11-23
 2026053,6282,Investment Advice,PERSHING SQUARE INC.,2026-11-23
@@ -2135,6 +2137,7 @@ cik,sic,sic_desc,edgar_name,fetched
 2109150,3621,Motors & Generators,INNIO N.V.,2026-11-23
 2110029,3620,Electrical Industrial Apparatus,"ERock, Inc.",2026-11-23
 2110105,7373,Services-Computer Integrated Systems Design,Quantinuum Inc.,2026-11-23
+2113060,7372,Services-Prepackaged Software,IQM Quantum Computers Oyj,2026-12-17
 2114044,2836,"Biological Products, (No Diagnostic Substances)","Hemab Therapeutics Holdings, Inc.",2026-11-23
 2115119,6035,"Savings Institution, Federally Chartered","Columbia Financial, Inc./MD/",2026-11-23
 2115436,2911,Petroleum Refining,ExxonMobil Holdings Corp,2026-11-23
