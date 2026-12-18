@@ -1406,6 +1406,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1709048,3674,Semiconductors & Related Devices,GLOBALFOUNDRIES Inc.,2026-11-23
 1709442,6021,National Commercial Banks,FIRSTSUN CAPITAL BANCORP,2026-11-23
 1709682,7359,"Services-Equipment Rental & Leasing, NEC","Custom Truck One Source, Inc.",2026-11-23
+1709941,2834,Pharmaceutical Preparations,"BioAge Labs, Inc.",2026-12-18
 1710072,2834,Pharmaceutical Preparations,"Edgewise Therapeutics, Inc.",2026-11-23
 1710155,3851,Ophthalmic Goods,"National Vision Holdings, Inc.",2026-11-23
 1710340,2834,Pharmaceutical Preparations,"Eton Pharmaceuticals, Inc.",2026-11-23
@@ -2022,6 +2023,7 @@ cik,sic,sic_desc,edgar_name,fetched
 2011641,5070,Wholesale-Hardware & Plumbing & Heating Equipment & Supplies,Ferguson Enterprises Inc. /DE/,2026-11-23
 2012383,6211,"Security Brokers, Dealers & Flotation Companies","BlackRock, Inc.",2026-11-23
 2012593,2834,Pharmaceutical Preparations,"Rapport Therapeutics, Inc.",2026-11-23
+2013320,4731,Arrangement of  Transportation of  Freight & Cargo,Eastern International Ltd.,2026-12-18
 2013649,5810,Retail-Eating & Drinking Places,Chagee Holdings Ltd.,2026-11-23
 2013745,2911,Petroleum Refining,"Calumet, Inc. /DE",2026-11-23
 2014596,8093,"Services-Specialty Outpatient Facilities, NEC","Concentra Group Holdings Parent, Inc.",2026-11-23
@@ -2085,6 +2087,7 @@ cik,sic,sic_desc,edgar_name,fetched
 2068577,5810,Retail-Eating & Drinking Places,"Black Rock Coffee Bar, Inc.",2026-11-23
 2070457,6199,Finance Services,"Twenty One Capital, Inc.",2026-11-23
 2070849,8071,Services-Medical Laboratories,"BillionToOne, Inc.",2026-11-23
+2071288,8071,Services-Medical Laboratories,"Lumexa Imaging Holdings, Inc.",2026-12-18
 2071668,2024,Ice Cream & Frozen Desserts,Magnum Ice Cream Co N.V.,2026-11-23
 2071778,6798,Real Estate Investment Trusts,Fermi Inc.,2026-11-23
 2074176,1311,Crude Petroleum & Natural Gas,"Viper Energy, Inc.",2026-11-23
@@ -2401,6 +2404,7 @@ cik,sic,sic_desc,edgar_name,fetched
 708821,3578,Calculating & Accounting Machines (No Electronic Computers),PAR TECHNOLOGY CORP,2026-11-23
 708955,6021,National Commercial Banks,FIRST FINANCIAL BANCORP /OH/,2026-11-23
 709283,3572,Computer Storage Devices,QUANTUM CORP /DE/,2026-11-23
+709337,6022,State Commercial Banks,FARMERS NATIONAL BANC CORP /OH/,2026-12-18
 711377,2835,In Vitro & In Vivo Diagnostic Substances,NEOGEN CORP,2026-11-23
 711404,3851,Ophthalmic Goods,"COOPER COMPANIES, INC.",2026-11-23
 711669,6022,State Commercial Banks,COLONY BANKCORP INC,2026-12-08
@@ -2420,6 +2424,7 @@ cik,sic,sic_desc,edgar_name,fetched
 716314,3560,General Industrial Machinery & Equipment,GRAHAM CORP,2026-11-23
 71691,2711,Newspapers: Publishing or  Publishing & Printing,NEW YORK TIMES CO,2026-11-23
 717423,1311,Crude Petroleum & Natural Gas,MURPHY OIL CORP,2026-11-23
+717538,6021,National Commercial Banks,ARROW FINANCIAL CORP,2026-12-18
 717605,2821,"Plastic Materials, Synth Resins & Nonvulcan Elastomers",HEXCEL CORP /DE/,2026-11-23
 717826,3663,Radio & Tv Broadcasting & Communications Equipment,ERICSSON LM TELEPHONE CO,2026-11-23
 717954,7200,Services-Personal Services,UNIFIRST CORP,2026-11-23
@@ -2442,6 +2447,7 @@ cik,sic,sic_desc,edgar_name,fetched
 723612,7510,Services-Auto Rental & Leasing (No Drivers),"AVIS BUDGET GROUP, INC.",2026-11-23
 724004,3823,"Industrial Instruments For Measurement, Display, and Control",MESA LABORATORIES INC /CO/,2026-11-23
 724910,3674,Semiconductors & Related Devices,NVE CORP /NEW/,2026-11-23
+72573,3873,"Watches, Clocks, Clockwork Operated Devices/Parts",MOVADO GROUP INC,2026-12-18
 726728,6798,Real Estate Investment Trusts,REALTY INCOME CORP,2026-11-23
 726854,6021,National Commercial Banks,CITY HOLDING CO,2026-11-23
 726958,5500,Retail-Auto Dealers & Gasoline Stations,CASEYS GENERAL STORES INC,2026-11-23
