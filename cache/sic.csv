@@ -415,6 +415,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1161728,4900,"Electric, Gas & Sanitary Services",MGE ENERGY INC,2026-11-23
 1163165,2911,Petroleum Refining,CONOCOPHILLIPS,2026-11-23
 1163653,6211,"Security Brokers, Dealers & Flotation Companies",NOMURA HOLDINGS INC,2026-11-23
+1163668,6022,State Commercial Banks,"SOUTH PLAINS FINANCIAL, INC.",2026-12-19
 1163739,1381,Drilling Oil & Gas Wells,NABORS INDUSTRIES LTD,2026-11-23
 1164727,1040,Gold and Silver Ores,NEWMONT Corp /DE/,2026-11-23
 1164863,3050,"Gaskets, Packg & Sealg Devices & Rubber & Plastics Hose",Enpro Inc.,2026-11-23
@@ -1491,6 +1492,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1745999,2836,"Biological Products, (No Diagnostic Substances)",Beam Therapeutics Inc.,2026-11-23
 1746109,6021,National Commercial Banks,Bank First Corp,2026-11-23
 1746618,5961,Retail-Catalog & Mail-Order Houses,"Revolve Group, Inc.",2026-11-23
+1747172,,,"Kayne Anderson BDC, Inc.",2026-12-19
 1747777,,,Blue Owl Technology Finance Corp.,2026-11-23
 1748790,3990,Miscellaneous Manufacturing Industries,Amcor plc,2026-11-23
 1748797,3790,Miscellaneous Transportation Equipment,BRP Inc.,2026-11-23
@@ -1635,6 +1637,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1806310,2836,"Biological Products, (No Diagnostic Substances)","Taysha Gene Therapies, Inc.",2026-11-23
 1806540,2836,"Biological Products, (No Diagnostic Substances)","Lycia Therapeutics, Inc.",2026-11-23
 1806837,7372,Services-Prepackaged Software,"Vertex, Inc.",2026-11-23
+1807120,2834,Pharmaceutical Preparations,"Design Therapeutics, Inc.",2026-12-19
 1807794,3674,Semiconductors & Related Devices,Credo Technology Group Holding Ltd,2026-11-23
 1808805,3826,Laboratory Analytical Instruments,"Nautilus Biotechnology, Inc.",2026-11-23
 1808834,7359,"Services-Equipment Rental & Leasing, NEC","PROG Holdings, Inc.",2026-11-23
@@ -2070,6 +2073,7 @@ cik,sic,sic_desc,edgar_name,fetched
 2055592,6199,Finance Services,"Gemini Space Station, Inc.",2026-11-23
 2056611,2834,Pharmaceutical Preparations,"Latigo Biotherapeutics, Inc.",2026-12-16
 2058584,7372,Services-Prepackaged Software,DarkIris Inc.,2026-11-23
+2058707,2836,"Biological Products, (No Diagnostic Substances)","Attovia Therapeutics, Inc.",2026-12-19
 2058873,3674,Semiconductors & Related Devices,"Qnity Electronics, Inc.",2026-11-23
 2058897,6029,"Commercial Banks, NEC",Grupo Cibest S.A.,2026-11-23
 2062440,4812,Radiotelephone Communications,Kyivstar Group Ltd.,2026-11-23
@@ -2140,6 +2144,7 @@ cik,sic,sic_desc,edgar_name,fetched
 2109150,3621,Motors & Generators,INNIO N.V.,2026-11-23
 2110029,3620,Electrical Industrial Apparatus,"ERock, Inc.",2026-11-23
 2110105,7373,Services-Computer Integrated Systems Design,Quantinuum Inc.,2026-11-23
+2111860,3760,Guided Missiles & Space Vehicles & Parts,"Xtend AI Robotics, Inc.",2026-12-19
 2113060,7372,Services-Prepackaged Software,IQM Quantum Computers Oyj,2026-12-17
 2114044,2836,"Biological Products, (No Diagnostic Substances)","Hemab Therapeutics Holdings, Inc.",2026-11-23
 2115119,6035,"Savings Institution, Federally Chartered","Columbia Financial, Inc./MD/",2026-11-23
