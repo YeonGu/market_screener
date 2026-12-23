@@ -511,6 +511,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1280452,3674,Semiconductors & Related Devices,"MONOLITHIC POWER SYSTEMS, INC.",2026-11-23
 1280784,,,"Hercules Capital, Inc.",2026-11-23
 1281761,6021,National Commercial Banks,REGIONS FINANCIAL CORP,2026-11-23
+1282631,3674,Semiconductors & Related Devices,NETLIST INC,2026-12-23
 1282637,2860,Industrial Organic Chemicals,NEWMARKET CORP,2026-11-23
 1283699,4812,Radiotelephone Communications,"T-Mobile US, Inc.",2026-11-23
 1284812,6282,Investment Advice,"COHEN & STEERS, INC.",2026-11-23
@@ -684,6 +685,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1385157,5065,"Wholesale-Electronic Parts & Equipment, NEC",TE Connectivity plc,2026-11-23
 1385280,7830,Services-Motion Picture Theaters,"Cinemark Holdings, Inc.",2026-11-23
 1385849,1400,Mining & Quarrying of  Nonmetallic Minerals (No Fuels),ENERGY FUELS INC,2026-11-23
+1386278,6199,Finance Services,GREEN DOT CORP,2026-12-23
 1386716,4412,Deep Sea Foreign Transportation of  Freight,Star Bulk Carriers Corp.,2026-11-23
 1387467,3674,Semiconductors & Related Devices,ALPHA & OMEGA SEMICONDUCTOR Ltd,2026-11-23
 1388658,3841,Surgical & Medical Instruments & Apparatus,"iRhythm Holdings, Inc.",2026-11-23
@@ -696,6 +698,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1393052,7372,Services-Prepackaged Software,VEEVA SYSTEMS INC,2026-11-23
 1393311,6798,Real Estate Investment Trusts,Public Storage,2026-11-23
 1393434,2834,Pharmaceutical Preparations,"OCULAR THERAPEUTIX, INC",2026-11-23
+1393726,6331,"Fire, Marine & Casualty Insurance",TIPTREE INC.,2026-12-23
 1393818,6282,Investment Advice,Blackstone Inc.,2026-11-23
 1394056,3571,Electronic Computers,"ONE STOP SYSTEMS, INC.",2026-11-23
 1395064,2834,Pharmaceutical Preparations,TAKEDA PHARMACEUTICAL CO LTD,2026-11-23
@@ -885,6 +888,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1488139,1700,Construction - Special Trade Contractors,"Ameresco, Inc.",2026-11-23
 1488813,6022,State Commercial Banks,"Customers Bancorp, Inc.",2026-11-23
 1489393,2860,Industrial Organic Chemicals,LyondellBasell Industries N.V.,2026-11-23
+1489993,3841,Surgical & Medical Instruments & Apparatus,"Mobia Medical, Inc.",2026-12-23
 1490281,7311,Services-Advertising Agencies,"Groupon, Inc.",2026-11-23
 1490906,6035,"Savings Institution, Federally Chartered","Capitol Federal Financial, Inc.",2026-11-23
 1490978,2834,Pharmaceutical Preparations,"Schrodinger, Inc.",2026-11-23
@@ -1035,6 +1039,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1560385,4833,Television Broadcasting Stations,Liberty Media Corp,2026-11-23
 1561032,6798,Real Estate Investment Trusts,"National Healthcare Properties, Inc.",2026-11-23
 15615,1623,"Water, Sewer, Pipeline, Comm & Power Line Construction",MASTEC INC,2026-11-23
+1561540,1040,Gold and Silver Ores,Torex Resources Inc.,2026-12-23
 1561550,7372,Services-Prepackaged Software,"Datadog, Inc.",2026-11-23
 1561861,4512,"Air Transportation, Scheduled","Grupo Aeromexico, S.A.B. de C.V.",2026-11-23
 1561894,6799,"Investors, NEC","HA Sustainable Infrastructure Capital, Inc.",2026-11-23
@@ -1220,6 +1225,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1632970,6798,Real Estate Investment Trusts,"American Healthcare REIT, Inc.",2026-11-23
 1633917,7389,"Services-Business Services, NEC","PayPal Holdings, Inc.",2026-11-23
 1633978,3669,"Communications Equipment, NEC",Lumentum Holdings Inc.,2026-11-23
+1634117,5940,Retail-Miscellaneous Shopping Goods Stores,"Barnes & Noble Education, Inc.",2026-12-23
 1635088,2834,Pharmaceutical Preparations,Roivant Sciences Ltd.,2026-11-23
 1635327,7370,"Services-Computer Programming, Data Processing, Etc.",Flutter Entertainment plc,2026-11-23
 1636222,5812,Retail-Eating  Places,Wingstop Inc.,2026-11-23
@@ -2037,6 +2043,7 @@ cik,sic,sic_desc,edgar_name,fetched
 2015845,1531,Operative Builders,"Everus Construction Group, Inc.",2026-11-23
 2017206,6500,Real Estate,"Millrose Properties, Inc.",2026-11-23
 2017526,8071,Services-Medical Laboratories,"Freenome, Inc.",2026-11-23
+2018222,5600,Retail-Apparel & Accessory Stores,707 Cayman Holdings Ltd.,2026-12-23
 2019061,4610,Pipe Lines (No Natural Gas),South Bow Corp,2026-11-23
 2019410,8071,Services-Medical Laboratories,"Caris Life Sciences, Inc.",2026-11-23
 2019804,3443,Fabricated Plate Work (Boiler Shops),Terrestrial Energy Inc. /DE/,2026-11-23
@@ -2165,6 +2172,7 @@ cik,sic,sic_desc,edgar_name,fetched
 2132582,3812,"Search, Detection, Navigation, Guidance, Aeronautical Sys",Lyntris Inc.,2026-11-23
 2132873,7990,Services-Miscellaneous Amusement & Recreation,MSG Rangers Corp.,2026-11-23
 21344,2080,Beverages,COCA COLA CO,2026-11-23
+2134688,5140,Wholesale-Groceries & Related Products,Sysco Holdings Corp,2026-12-23
 2136387,6531,Real Estate Agents & Managers (For Others),Real REMAX Group Inc.,2026-11-23
 2141406,3620,Electrical Industrial Apparatus,Accelevation Holdings Corp.,2026-11-23
 2143673,1090,Miscellaneous Metal Ores,Uranium Royalty Corp.,2026-11-23
