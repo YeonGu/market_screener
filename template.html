@@ -140,7 +140,7 @@ const COLS = [
   {k:"n",  h:"名称", l:1},
   {k:"sp", h:"近 120 日", l:1, nosort:1, w:100},
   {k:"c",  h:"收盘", w:70},
-  {k:"r1", h:"1 日", w:56}, {k:"r5", h:"5 日", w:56}, {k:"r20", h:"20 日", w:56}, {k:"r60", h:"60 日", w:56},
+  {k:"r1", h:"1 日", w:56}, {k:"r5", h:"5 日", w:56}, {k:"r10", h:"10 日", w:56}, {k:"r20", h:"20 日", w:56}, {k:"r60", h:"60 日", w:56},
   {k:"hi", h:"距 52 周高", w:72}, {k:"m200", h:"距 200 日线", w:76},
   {k:"adv",h:"成交额 / 日", w:80},
   {k:"ra", h:"排名 全 · 板", w:84},
@@ -150,7 +150,7 @@ const ECOLS = [
   {k:"n",  h:"代表", l:1},
   {k:"sp", h:"近 120 日", l:1, nosort:1, w:100},
   {k:"c",  h:"收盘", w:70},
-  {k:"r1", h:"1 日", w:56}, {k:"r5", h:"5 日", w:56}, {k:"r20", h:"20 日", w:56}, {k:"r60", h:"60 日", w:56},
+  {k:"r1", h:"1 日", w:56}, {k:"r5", h:"5 日", w:56}, {k:"r10", h:"10 日", w:56}, {k:"r20", h:"20 日", w:56}, {k:"r60", h:"60 日", w:56},
   {k:"hi", h:"距 52 周高", w:72}, {k:"m200", h:"距 200 日线", w:76},
   {k:"adv",h:"成交额 / 日", w:80},
   {k:"nin",h:"名单内", w:60},
@@ -171,7 +171,7 @@ function erow(e, flat){
     `<td class="rep l" title="${esc(e.n)}">${e.nh}</td>`+
     (flat?`<td class="bd">${esc(secname(e.s))}</td>`:"")+
     `<td class="l">${spark(e.sp)}</td><td>${price(e.c)}</td>`+
-    numcell(e.r1,pct)+numcell(e.r5,pct)+numcell(e.r20,pct)+numcell(e.r60,pct)+numcell(e.hi,pct)+numcell(e.m200,pct)+
+    numcell(e.r1,pct)+numcell(e.r5,pct)+numcell(e.r10,pct)+numcell(e.r20,pct)+numcell(e.r60,pct)+numcell(e.hi,pct)+numcell(e.m200,pct)+
     `<td>${money(e.adv)}</td><td class="rk">${e.nin==null?"—":e.nin}</td></tr>`;
 }
 function ethead(flat){
@@ -235,7 +235,7 @@ function row(r, flat){
     `<td class="nm l" title="${esc(r.n)} — SIC: ${esc(r.sic)}">${esc(r.n)}</td>`+
     (flat?`<td class="bd">${esc(b.n)}</td>`:"")+
     `<td class="l">${spark(r.sp)}</td>`+
-    `<td>${price(r.c)}</td>`+numcell(r.r1,pct)+numcell(r.r5,pct)+numcell(r.r20,pct)+numcell(r.r60,pct)+
+    `<td>${price(r.c)}</td>`+numcell(r.r1,pct)+numcell(r.r5,pct)+numcell(r.r10,pct)+numcell(r.r20,pct)+numcell(r.r60,pct)+
     numcell(r.hi,pct)+numcell(r.m200,pct)+`<td>${money(r.adv)}</td><td class="rk">${rk}</td></tr>`;
 }
 function thead(flat){

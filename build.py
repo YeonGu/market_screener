@@ -120,7 +120,7 @@ def main():
         return C.iloc[-1] / C.iloc[-1 - k] - 1
 
     M = pd.DataFrame({
-        "close": C.iloc[-1], "r1": ret(1), "r5": ret(5), "r20": ret(20), "r60": ret(60),
+        "close": C.iloc[-1], "r1": ret(1), "r5": ret(5), "r10": ret(10), "r20": ret(20), "r60": ret(60),
         "off_high": C.iloc[-1] / H.iloc[-252:].max() - 1,
         "vs_ma200": C.iloc[-1] / C.iloc[-200:].mean() - 1,
         "vs_ma50": C.iloc[-1] / C.iloc[-50:].mean() - 1,
@@ -144,7 +144,7 @@ def main():
     csv["prev_asof"] = prev_asof
     csv["board_name"] = csv.board.map(lambda b: BOARDS[b][0])
     cols = ["asof", "ticker", "name", "type", "board", "board_name", "sic", "sic_desc", "adv", "rank_all",
-            "rank_board", "close", "r1", "r5", "r20", "r60", "off_high", "vs_ma50", "vs_ma200", "new", "prev_asof"]
+            "rank_board", "close", "r1", "r5", "r10", "r20", "r60", "off_high", "vs_ma50", "vs_ma200", "new", "prev_asof"]
     csv = csv[cols].sort_values(["board", "rank_board"])
     HIST.mkdir(parents=True, exist_ok=True)
     csv.to_csv(HIST / f"watchlist_{asof.date()}.csv", index=False)
@@ -170,7 +170,7 @@ def main():
     def rec(t, r):
         f = lambda x: None if pd.isna(x) else round(float(x), 5)
         return {"t": t, "n": r["name"], "b": r.board, "adv": f(r.adv), "ra": int(r.rank_all), "rb": int(r.rank_board),
-                "c": f(r.close), "r1": f(r.r1), "r5": f(r.r5), "r20": f(r.r20), "r60": f(r.r60),
+                "c": f(r.close), "r1": f(r.r1), "r5": f(r.r5), "r10": f(r.r10), "r20": f(r.r20), "r60": f(r.r60),
                 "hi": f(r.off_high), "m200": f(r.vs_ma200), "m50": f(r.vs_ma50), "new": bool(r.new),
                 "sic": r.sic_desc.title(), "sp": spark[t]}
 
@@ -189,7 +189,7 @@ def main():
                       "x": EXTRA[t][0] if t in EXTRA else None, "p": EXTRA[t][2] if t in EXTRA else "",
                       "adv": f(adv.get(t)), "c": f(r["close"]) if r is not None else None,
                       **{k: (f(r[c]) if r is not None else None) for k, c in
-                         [("r1", "r1"), ("r5", "r5"), ("r20", "r20"), ("r60", "r60"), ("hi", "off_high"), ("m200", "vs_ma200")]},
+                         [("r1", "r1"), ("r5", "r5"), ("r10", "r10"), ("r20", "r20"), ("r60", "r60"), ("hi", "off_high"), ("m200", "vs_ma200")]},
                       "nin": n_in,
                       "sp": [None if np.isnan(x) else round(float(x), 4) for x in C[t].iloc[-SPARK:].to_numpy()] if t in C else []})
 
