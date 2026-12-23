@@ -77,6 +77,13 @@ EXTRA = {
     "DRAM": ("存储芯片（主动管理）", "THEME", "TECH"),
     "QTUM": ("量子计算", "THEME", "TECH"),
     "TAN": ("太阳能", "THEME", "ENGY"),
+    "KWEB": ("中国互联网", "THEME", "COMM"),
+    "COPX": ("铜矿", "THEME", "MATL"),
+    "REMX": ("稀土与战略金属", "THEME", "MATL"),
+    "GRID": ("电网与电气设备", "THEME", "INDU"),
+    "SHLD": ("国防科技", "THEME", "INDU"),
+    "UFO": ("太空", "THEME", "INDU"),
+    "ROBO": ("机器人与自动化", "THEME", "INDU"),
 }
 
 # SIC 区间 -> 板块。按顺序匹配，先写的优先（细的在前，粗的在后）。
