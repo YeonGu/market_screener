@@ -30,7 +30,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import fetch  # noqa: E402
 import fetch_sic  # noqa: E402
-from boards import BOARDS, SECTORS, board_of  # noqa: E402
+from boards import BOARDS, EXTRA, SECTORS, board_of  # noqa: E402
 
 DATA = fetch.DATA
 SITE = HERE / "site"
@@ -111,7 +111,7 @@ def main():
     w = u[pick].copy()
 
     # 价格与指标（拆股调整后）
-    tick = sorted(set(w.index) | {v[1] for v in BOARDS.values() if v[1]} | {s[2] for s in SECTORS if s[2]} | {"SPY", "QQQ"})
+    tick = sorted(set(w.index) | {v[1] for v in BOARDS.values() if v[1]} | {s[2] for s in SECTORS if s[2]} | set(EXTRA))
     dd = adjust_splits(d[d.ticker.isin(tick)].copy(), fetch.splits((asof - timedelta(days=400)).date()))
     C = wide(dd, "close", cal, tick).ffill(limit=3)
     H = wide(dd, "high", cal, tick)
@@ -164,7 +164,7 @@ def main():
         f'<p style="color:#7a7a7a">最近 {KEEP_HIST} 期滚动保留 · <a href="../">返回</a></p><ul>{links}</ul>')
 
     # 网页
-    etf = M.reindex(sorted({v[1] for v in BOARDS.values() if v[1]} | {s[2] for s in SECTORS if s[2]} | {"SPY", "QQQ"}))
+    etf = M.reindex(sorted({v[1] for v in BOARDS.values() if v[1]} | {s[2] for s in SECTORS if s[2]} | set(EXTRA)))
     spark = {t: [None if np.isnan(x) else round(float(x), 4) for x in C[t].iloc[-SPARK:].to_numpy()] for t in w.index}
 
     def rec(t, r):
@@ -174,18 +174,19 @@ def main():
                 "hi": f(r.off_high), "m200": f(r.vs_ma200), "m50": f(r.vs_ma50), "new": bool(r.new),
                 "sic": r.sic_desc.title(), "sp": spark[t]}
 
-    # 行业 ETF 视图：每只 ETF 一行，标出它代表的大类 / 细分板块；SPY、QQQ 作基准
+    # 行业 ETF 视图：每只 ETF 一行，标出它代表的大类 / 细分板块；大盘与主题 ETF 来自 boards.EXTRA
     erows = []
-    for t in ["SPY", "QQQ"] + sorted(etf.index.difference(["SPY", "QQQ"])):
+    for t in [*EXTRA, *sorted(etf.index.difference(list(EXTRA)))]:
         r = M.loc[t] if t in M.index else None
         sec_of = [k for k, n, e in SECTORS if e == t]
         bds = [k for k, v in BOARDS.items() if v[1] == t]
-        s = sec_of[0] if sec_of else (BOARDS[bds[0]][2] if bds else "MKT")
+        s = sec_of[0] if sec_of else (BOARDS[bds[0]][2] if bds else EXTRA[t][1])
         f = lambda x: None if x is None or pd.isna(x) else round(float(x), 5)
         # 名单里归它代表的个股数：大类 ETF 数整个大类，细分 ETF 数它代表的板块
         n_in = (int((w.board.map(lambda b: BOARDS[b][2]) == s).sum()) if sec_of
                 else int(w.board.isin(bds).sum()) if bds else None)
-        erows.append({"t": t, "s": s, "lead": bool(sec_of) or t in ("SPY", "QQQ"), "bds": bds,
+        erows.append({"t": t, "s": s, "lead": bool(sec_of), "bds": bds,
+                      "x": EXTRA[t][0] if t in EXTRA else None, "p": EXTRA[t][2] if t in EXTRA else "",
                       "adv": f(adv.get(t)), "c": f(r["close"]) if r is not None else None,
                       **{k: (f(r[c]) if r is not None else None) for k, c in
                          [("r1", "r1"), ("r5", "r5"), ("r20", "r20"), ("r60", "r60"), ("hi", "off_high"), ("m200", "vs_ma200")]},

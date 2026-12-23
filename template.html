@@ -155,20 +155,19 @@ const ECOLS = [
   {k:"adv",h:"成交额 / 日", w:80},
   {k:"nin",h:"名单内", w:60},
 ];
-const MKT = {k:"MKT", n:"大盘"};
-const secname = k => k==="MKT" ? "大盘" : (D.sectors.find(s=>s.k===k)||{}).n || k;
+const MKT = {k:"MKT", n:"大盘"}, THEME = {k:"THEME", n:"主题"};
+const secname = k => k==="MKT" ? MKT.n : k==="THEME" ? THEME.n : (D.sectors.find(s=>s.k===k)||{}).n || k;
 function prepEtf(){
   for (const e of D.etfrows){
     const bn = e.bds.map(b=>D.boards[b].n);
-    if (e.t==="SPY") e.n = "标普 500", e.nh = "<b>标普 500</b>";
-    else if (e.t==="QQQ") e.n = "纳斯达克 100", e.nh = "<b>纳斯达克 100</b>";
+    if (e.x){ e.n = e.x; e.nh = esc(e.x); }
     else if (e.lead){ e.n = `${secname(e.s)}（大类）` + (bn.length?" · "+bn.join(" · "):"");
                       e.nh = `<b>${esc(secname(e.s))}（大类）</b>` + (bn.length?" · "+bn.map(esc).join(" · "):""); }
     else { e.n = bn.join(" · "); e.nh = bn.map(esc).join(" · "); }
   }
 }
 function erow(e, flat){
-  return `<tr class="${e.lead&&!flat&&e.s!=="MKT"?'lead':''}"><td class="t l">${esc(e.t)}</td>`+
+  return `<tr class="${e.lead&&!flat?'lead':''}"><td class="t l">${esc(e.t)}</td>`+
     `<td class="rep l" title="${esc(e.n)}">${e.nh}</td>`+
     (flat?`<td class="bd">${esc(secname(e.s))}</td>`:"")+
     `<td class="l">${spark(e.sp)}</td><td>${price(e.c)}</td>`+
@@ -183,7 +182,7 @@ function ethead(flat){
 function visibleEtf(){
   const q = st.q.trim().toLowerCase();
   return D.etfrows.filter(e=>{
-    if (st.sec && e.s!==st.sec) return false;
+    if (st.sec && e.s!==st.sec && e.p!==st.sec) return false;
     if (q && !(e.t.toLowerCase().startsWith(q) || e.n.toLowerCase().includes(q))) return false;
     return true;
   });
@@ -197,7 +196,7 @@ function renderEtf(){
         `<div class="etf">点表头排序比较</div></div><div><table>${ethead(1)}`+
         rows.slice().sort(cmp).map(e=>erow(e,1)).join("")+`</table></div></section>`;
   } else {
-    for (const s of [MKT, ...D.sectors]){
+    for (const s of [MKT, ...D.sectors, THEME]){
       const rr = rows.filter(e=>e.s===s.k);
       if (!rr.length) continue;
       const lead = rr.filter(e=>e.lead).sort(cmp), rest = rr.filter(e=>!e.lead).sort(cmp);
@@ -327,7 +326,7 @@ function init(){
   }
   $("#foot").innerHTML = `<p>宇宙：Polygon 普通股与 ADR（不含 ETF、优先股、权证、SPAC），当天有成交的 ${D.n_universe} 只里排名。`+
     `成交额 = 成交量 × VWAP，取近 ${D.rule.adv_days} 日中位数。板块 = SEC EDGAR 的 SIC 码映射到细分板块（个别大名字手工改），`+
-    `板块旁是参考 ETF（被动指数型）；「行业 ETF」把它们和 SPY、QQQ 放在一张表里比较，「名单内」= 名单中归该 ETF 所代表板块的个股数。价格已按拆股调整、未调股息。「排名 全 · 板」里加粗的是入选原因。红色 = 负值；红点 = 上一期不在名单里。`+
+    `板块旁是参考 ETF；「行业 ETF」把它们和大盘、主题 ETF 放在一张表里比较，「名单内」= 名单中归该 ETF 所代表板块的个股数。价格已按拆股调整、未调股息。「排名 全 · 板」里加粗的是入选原因。红色 = 负值；红点 = 上一期不在名单里。`+
     `生成于 ${D.built}。　<a href="latest.csv">下载 CSV</a>　<a href="history/">历史名单（最近 60 期）</a></p>`;
   render();
 }
