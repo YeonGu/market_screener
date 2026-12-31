@@ -414,6 +414,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1160330,6022,State Commercial Banks,BANK BRADESCO,2026-11-23
 1161125,6029,"Commercial Banks, NEC",BANK OF CHILE,2026-11-23
 1161728,4900,"Electric, Gas & Sanitary Services",MGE ENERGY INC,2026-11-23
+1162194,2834,Pharmaceutical Preparations,"TREELINE BIOSCIENCES, INC.",2026-12-31
 1163165,2911,Petroleum Refining,CONOCOPHILLIPS,2026-11-23
 1163653,6211,"Security Brokers, Dealers & Flotation Companies",NOMURA HOLDINGS INC,2026-11-23
 1163668,6022,State Commercial Banks,"SOUTH PLAINS FINANCIAL, INC.",2026-12-19
@@ -941,6 +942,7 @@ cik,sic,sic_desc,edgar_name,fetched
 1512499,4700,Transportation Services,"LINDBLAD EXPEDITIONS HOLDINGS, INC.",2026-11-23
 1512673,7372,Services-Prepackaged Software,"Block, Inc.",2026-11-23
 1512920,6199,Finance Services,SPROTT INC.,2026-11-23
+1513363,,,FIDUS INVESTMENT Corp,2026-12-31
 1513761,4400,Water Transportation,Norwegian Cruise Line Holdings Ltd.,2026-11-23
 1513845,7370,"Services-Computer Programming, Data Processing, Etc.",Nebius Group N.V.,2026-11-23
 1514416,7372,Services-Prepackaged Software,Bandwidth Inc.,2026-11-23
